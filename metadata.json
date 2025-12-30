@@ -1,0 +1,9 @@
+{
+  "name": "KissanDost AI",
+  "description": "An AI-powered farmer assistant providing crop disease detection, irrigation forecasting, voice-enabled chat, and yield analytics for Pakistani agriculture.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
